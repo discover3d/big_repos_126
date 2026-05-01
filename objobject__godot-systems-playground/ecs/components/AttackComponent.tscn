@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://yyktp2ya44pr"]
+
+[ext_resource type="Script" path="res://ecs/components/attack_component.gd" id="1_a7ksh"]
+
+[node name="AttackComponent" type="Node"]
+script = ExtResource("1_a7ksh")

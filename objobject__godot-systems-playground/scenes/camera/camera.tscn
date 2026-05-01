@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://cshv83jdg5ios"]
+
+[ext_resource type="Script" path="res://scenes/camera/camera.gd" id="1_nop2e"]
+
+[node name="Camera" type="Camera3D"]
+transform = Transform3D(1, 0, 0, 0, 0.707107, 0.707107, 0, -0.707107, 0.707107, 0, 0, 0)
+script = ExtResource("1_nop2e")

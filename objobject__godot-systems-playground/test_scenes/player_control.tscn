@@ -1,0 +1,18 @@
+[gd_scene load_steps=5 format=3 uid="uid://dxj81jahq2q58"]
+
+[ext_resource type="Script" path="res://test_scenes/player_control.gd" id="1_ei62n"]
+[ext_resource type="PackedScene" uid="uid://cspu3duqcl6ot" path="res://scenes/game_area/game_area.tscn" id="1_hglge"]
+[ext_resource type="PackedScene" uid="uid://bdg65pweh148" path="res://scenes/player/player.tscn" id="2_pqsx3"]
+[ext_resource type="PackedScene" uid="uid://cshv83jdg5ios" path="res://scenes/camera/camera.tscn" id="3_wlelt"]
+
+[node name="PlayerControl" type="Node"]
+script = ExtResource("1_ei62n")
+
+[node name="Player" parent="." instance=ExtResource("2_pqsx3")]
+transform = Transform3D(1.8, 0, 0, 0, 1.8, 0, 0, 0, 1.8, 0, 2.02382, 0)
+
+[node name="GameArea" parent="." instance=ExtResource("1_hglge")]
+transform = Transform3D(64, 0, 0, 0, 64, 0, 0, 0, 64, 0, -1, 0)
+
+[node name="Camera" parent="." instance=ExtResource("3_wlelt")]
+target_node_path = NodePath("../Player")
